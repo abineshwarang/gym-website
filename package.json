@@ -1,0 +1,20 @@
+{
+  "name": "grand-fitness-website",
+  "version": "1.0.0",
+  "description": "Grand Fitness Gym Website - Root Project Directory",
+  "scripts": {
+    "setup": "node setup.js",
+    "start:backend": "cd backend && npm start",
+    "start:frontend": "cd frontend && npm start",
+    "dev:backend": "cd backend && npm run dev"
+  },
+  "keywords": [
+    "gym",
+    "react",
+    "express",
+    "mongodb",
+    "nodemailer"
+  ],
+  "author": "Abinesh",
+  "license": "MIT"
+}

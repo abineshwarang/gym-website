@@ -1,0 +1,40 @@
+/* src/styles/Navbar.css */
+.navbar {
+    padding: 15px 0;
+    box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.1);
+  }
+  
+  .navbar-brand {
+    font-size: 1.5rem;
+    font-weight: bold;
+    display: flex;
+    align-items: center;
+  }
+  
+  .logo {
+    width: 10px;
+    height: auto;
+    margin-right: 10px;
+  }
+  
+  .nav-link {
+    font-size: 1.1rem;
+    margin-right: 15px;
+    color: white !important;
+    transition: 0.3s;
+  }
+  
+  .nav-link:hover {
+    color: #ffcc00 !important;
+  }
+  
+  .navbar-toggler {
+    border: none;
+    outline: none;
+  }
+  
+  @media (max-width: 768px) {
+    .navbar-nav {
+      text-align: center;
+    }
+  }
