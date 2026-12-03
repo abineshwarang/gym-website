@@ -8,7 +8,7 @@ const Membership = () => {
   return (
     <section className="membership-section">
       <div className="container">
-        <div className="row justify-content-center">
+        <div className="row justify-content-center gy-4">
           <div className="col-md-4">
             <div className="plan-card">
               <h4 className="plan-title">Three Months Plan</h4>

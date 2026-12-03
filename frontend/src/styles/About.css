@@ -62,10 +62,15 @@
   font-size: 18px;
   margin-bottom: 30px;
 }
-.equipment-img{
-  width: 100px;
-  height: 300px;
+.equipment-img {
+  width: 100%;
+  max-width: 280px;
+  height: 220px;
+  object-fit: cover;
+  border-radius: 10px;
+  margin-bottom: 15px;
 }
+
 .equipment-card {
   background-color: #333;
   padding: 20px;
@@ -76,12 +81,6 @@
 
 .equipment-card:hover {
   transform: scale(1.05);
-}
-
-.equipment-img {
-  width: 50%;
-  border-radius: 10px;
-  margin-bottom: 15px;
 }
 
 .equipment-card h4 {
@@ -112,4 +111,28 @@
   width: 80%;
   border-radius: 10px;
   box-shadow: 0 4px 8px rgba(255, 255, 255, 0.2);
+}
+
+@media (max-width: 768px) {
+  .about-section {
+    padding: 40px 0;
+  }
+
+  .about-title {
+    font-size: 2rem;
+  }
+
+  .section-title {
+    font-size: 1.75rem;
+  }
+
+  .about-image,
+  .trainer-image {
+    width: 100%;
+    margin-top: 25px;
+  }
+
+  .equipment-card:hover {
+    transform: none;
+  }
 }

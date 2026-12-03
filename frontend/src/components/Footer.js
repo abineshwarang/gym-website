@@ -9,7 +9,7 @@ const Footer = () => {
   return (
     <footer className="footer">
       <Container>
-        <Row className="footer-top">
+        <Row className="footer-top gy-4">
           <Col md={4} className="footer-logo-section">
             <img src={gymLogo} alt="Grand Fitness Logo" className="footer-logo" />
             <h4 className="footer-title">Grand Fitness</h4>

@@ -43,11 +43,25 @@
   font-size: 16px;
   margin: 8px 0;
   display: flex;
-  align-items: center;
+  align-items: flex-start;
+  word-break: break-word;
+}
+
+.footer-contact a {
+  color: #bbb;
+  text-decoration: none;
+  word-break: break-word;
+  transition: 0.3s;
+}
+
+.footer-contact a:hover {
+  color: #ffd700;
 }
 
 .footer-icon {
   margin-right: 10px;
+  margin-top: 4px;
+  flex-shrink: 0;
   color: #ffd700;
 }
 

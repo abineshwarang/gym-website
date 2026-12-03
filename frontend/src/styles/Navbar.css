@@ -5,6 +5,9 @@
   background: #1e1e1e;
   padding: 8px 30px;
   box-shadow: 0 4px 12px rgba(0, 0, 0, 0.4);
+  position: relative;
+  z-index: 1000;
+  width: 100%;
 }
 
 .navbar-container {
@@ -14,11 +17,17 @@
   justify-content: space-between;
 }
 
+.navbar-logo {
+  display: flex;
+  align-items: center;
+  flex-shrink: 0;
+}
+
 .navbar-logo img {
   height: 95px;
   width: auto;
   object-fit: contain;
-  filter: drop-shadow(0px 2px 4px rgba(0,0,0,0.5));
+  filter: drop-shadow(0px 2px 4px rgba(0, 0, 0, 0.5));
   transition: transform 0.3s ease;
 }
 
@@ -26,9 +35,26 @@
   transform: scale(1.04);
 }
 
+.menu-toggle {
+  display: none;
+  background: transparent;
+  border: 1px solid rgba(255, 193, 7, 0.4);
+  border-radius: 6px;
+  color: #ffc107;
+  font-size: 24px;
+  padding: 6px 10px;
+  cursor: pointer;
+  align-items: center;
+  justify-content: center;
+  line-height: 1;
+}
+
 .nav-menu {
   display: flex;
+  align-items: center;
   list-style: none;
+  margin: 0;
+  padding: 0;
 }
 
 .nav-menu li {
@@ -45,6 +71,8 @@
   letter-spacing: 1.2px;
   padding: 8px 4px;
   position: relative;
+  white-space: nowrap;
+  display: inline-block;
   transition: color 0.3s ease, transform 0.2s ease;
 }
 
@@ -60,10 +88,67 @@
   transition: width 0.3s ease-in-out;
 }
 
-.nav-menu li a:hover {
+.nav-menu li a:hover,
+.nav-menu li a.active {
   color: #ffc107;
 }
 
-.nav-menu li a:hover::after {
+.nav-menu li a:hover::after,
+.nav-menu li a.active::after {
   width: 100%;
+}
+
+@media (max-width: 991px) {
+  .navbar {
+    padding: 10px 16px;
+  }
+
+  .navbar-logo img {
+    height: 60px;
+  }
+
+  .menu-toggle {
+    display: flex;
+  }
+
+  .nav-menu {
+    display: none;
+    flex-direction: column;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    width: 100%;
+    background: #1e1e1e;
+    border-top: 1px solid #333;
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.5);
+    padding: 10px 0 18px;
+    z-index: 999;
+  }
+
+  .nav-menu.active {
+    display: flex;
+  }
+
+  .nav-menu li {
+    width: 100%;
+    margin: 0;
+    text-align: center;
+  }
+
+  .nav-menu li a {
+    display: block;
+    width: 100%;
+    padding: 12px 20px;
+    font-size: 15px;
+  }
+
+  .nav-menu li a::after {
+    display: none;
+  }
+}
+
+@media (max-width: 480px) {
+  .navbar-logo img {
+    height: 52px;
+  }
 }
